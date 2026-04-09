@@ -1,0 +1,7 @@
+{
+  "name": "ProPhoto AI - Background Remover & Product Enhancer",
+  "description": "Professional background removal and product image enhancement using Gemini AI. Upload your photos and transform them into high-quality e-commerce assets instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
